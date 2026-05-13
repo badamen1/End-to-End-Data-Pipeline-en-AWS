@@ -1,0 +1,21 @@
+order_id,customer_id,order_date,product_category,payment_method,total,status,country
+1001,501,2026-01-01,Electronics,Credit Card,899.99,completed,USA
+1002,502,2026-01-02,Fashion,PayPal,120.50,completed,Canada
+1003,503,2026-01-03,Home,Credit Card,75.00,pending,Mexico
+1004,504,2026-01-04,Electronics,Debit Card,450.99,completed,USA
+1005,505,2026-01-05,Sports,PayPal,89.99,cancelled,Brazil
+1006,506,2026-01-06,Books,Credit Card,25.50,completed,Spain
+1007,507,2026-01-07,Electronics,Credit Card,1299.00,completed,USA
+1008,508,2026-01-08,Fashion,Debit Card,49.99,pending,Argentina
+1009,509,2026-01-09,Beauty,PayPal,60.00,completed,Colombia
+1010,510,2026-01-10,Home,Credit Card,310.45,completed,Chile
+1011,511,2026-01-11,Sports,Credit Card,150.00,completed,USA
+1012,512,2026-01-12,Electronics,PayPal,999.99,completed,Canada
+1013,513,2026-01-13,Books,Debit Card,15.99,cancelled,Peru
+1014,514,2026-01-14,Beauty,Credit Card,220.00,completed,Mexico
+1015,515,2026-01-15,Fashion,PayPal,340.75,completed,USA
+1016,516,2026-01-16,Electronics,Credit Card,799.49,pending,Brazil
+1017,517,2026-01-17,Home,Debit Card,110.00,completed,Argentina
+1018,518,2026-01-18,Sports,PayPal,95.50,completed,Colombia
+1019,519,2026-01-19,Beauty,Credit Card,45.00,completed,Chile
+1020,520,2026-01-20,Electronics,Credit Card,1500.00,completed,USA
